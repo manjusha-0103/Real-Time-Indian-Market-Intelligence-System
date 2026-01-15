@@ -1,27 +1,4 @@
-Project Architecture
 
-market-intel/
-── scraper/
-  -twitter_scraper.py
-  -rate_limiter.py
-  selenium_driver.py
-── processing/
-  cleaner.py
-  deduplicator.py
-  feature_engineering.py
-── storage/
-  parquet_store.py
-── analysis/
-  signal_generator.py
-  visualizer.py
-── utils/
-  logger.py
-  config.py
-  data/
-   sample_output.parquet
-main.py
-requirements.txt
-README.md
 
 
 
